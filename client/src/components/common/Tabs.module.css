@@ -1,0 +1,78 @@
+.tabs {
+  width: 100%;
+}
+
+.tabList {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--light-gray);
+  margin-bottom: 24px;
+  overflow-x: auto;
+}
+
+.tab {
+  position: relative;
+  padding: 12px 24px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--medium-gray);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--charcoal);
+}
+
+.tab.active {
+  color: var(--gold-600);
+}
+
+.tabLabel {
+  position: relative;
+  z-index: 1;
+}
+
+.activeIndicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--gold-500);
+  border-radius: 2px 2px 0 0;
+}
+
+.tabPanel {
+  min-height: 200px;
+}
+
+/* Smooth transitions */
+.tabPanel > div {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .tab {
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+}

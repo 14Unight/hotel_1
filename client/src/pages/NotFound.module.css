@@ -1,0 +1,5 @@
+.notFound { min-height: 80vh; display: flex; align-items: center; justify-content: center; padding: 40px 24px; background: var(--charcoal); }
+.content { text-align: center; }
+.content svg { color: var(--gold-500); margin-bottom: 24px; }
+.content h1 { font-size: 6rem; color: white; margin-bottom: 16px; font-weight: 300; }
+.content p { color: var(--light-gray); margin-bottom: 32px; }

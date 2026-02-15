@@ -1,0 +1,76 @@
+.contact { padding-bottom: 80px; }
+.hero { text-align: center; padding: 120px 20px 60px; background: linear-gradient(135deg, #1a1a1a, #2d2d2d); }
+.hero h1 { font-size: 3rem; color: white; margin-bottom: 16px; font-weight: 300; }
+.hero p { color: var(--gold-500); }
+.content { max-width: 1200px; margin: 0 auto; padding: 60px 24px; display: grid; gap: 60px; }
+@media (min-width: 768px) { .content { grid-template-columns: 1fr 2fr; } }
+.info { display: flex; flex-direction: column; gap: 32px; }
+.item { display: flex; gap: 16px; align-items: flex-start; }
+.item svg { color: var(--gold-500); margin-top: 4px; }
+.item h3 { font-size: 1rem; margin-bottom: 4px; font-weight: 500; }
+.item p { color: var(--medium-gray); margin: 0; }
+.form { display: flex; flex-direction: column; gap: 24px; }
+
+/* Textarea */
+.textareaWrapper { position: relative; }
+.textarea {
+  width: 100%;
+  padding: 24px 16px 8px;
+  border: 1px solid var(--light-gray);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 120px;
+  transition: all var(--transition-base);
+}
+.textarea:focus { outline: none; border-color: var(--gold-500); box-shadow: 0 0 0 3px rgba(197, 160, 84, 0.1); }
+.textareaError { border-color: var(--error) !important; }
+.textareaError:focus { box-shadow: 0 0 0 3px rgba(139, 26, 26, 0.1) !important; }
+.textareaLabel {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: var(--medium-gray);
+  pointer-events: none;
+  transition: all var(--transition-base);
+}
+.textarea:focus ~ .textareaLabel,
+.textarea:not(:placeholder-shown) ~ .textareaLabel {
+  top: 8px;
+  transform: translateY(0);
+  font-size: 12px;
+  color: var(--gold-500);
+}
+.textareaErrorMessage {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--error);
+  animation: slideIn 0.3s ease-out;
+}
+.textareaErrorMessage svg { width: 14px; height: 14px; flex-shrink: 0; }
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Success State */
+.success { text-align: center; padding: 60px 20px; }
+.successIcon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 24px;
+  background: var(--gold-500);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.success h2 { font-size: 2rem; margin-bottom: 16px; font-weight: 300; }
+.success p { color: var(--medium-gray); margin-bottom: 24px; }

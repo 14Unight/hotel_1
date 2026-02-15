@@ -1,0 +1,155 @@
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #0A0A0A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.logoWrapper {
+  width: 120px;
+  height: 120px;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+}
+
+.logoBg {
+  fill: #0A0A0A;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  color: #C5A054;
+  margin: 0;
+  text-align: center;
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  color: #A8A8A8;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.progressWrapper {
+  width: 200px;
+  height: 2px;
+  background: rgba(197, 160, 84, 0.2);
+  border-radius: 1px;
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+.progressBar {
+  height: 100%;
+  background: linear-gradient(90deg, #C5A054, #FFD966);
+  border-radius: 1px;
+}
+
+.loadingText {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  color: #6B6B6B;
+  text-transform: uppercase;
+  margin: 0;
+  min-height: 1em;
+}
+
+/* Decorative Corners */
+.cornerTL,
+.cornerTR,
+.cornerBL,
+.cornerBR {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-color: #C5A054;
+  border-style: solid;
+  opacity: 0.3;
+}
+
+.cornerTL {
+  top: 30px;
+  left: 30px;
+  border-width: 1px 0 0 1px;
+}
+
+.cornerTR {
+  top: 30px;
+  right: 30px;
+  border-width: 1px 1px 0 0;
+}
+
+.cornerBL {
+  bottom: 30px;
+  left: 30px;
+  border-width: 0 0 1px 1px;
+}
+
+.cornerBR {
+  bottom: 30px;
+  right: 30px;
+  border-width: 0 1px 1px 0;
+}
+
+/* Animated Lines */
+.line1,
+.line2 {
+  position: absolute;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C5A054, transparent);
+  transform-origin: left center;
+}
+
+.line1 {
+  top: 50%;
+  left: 0;
+  width: 100%;
+}
+
+.line2 {
+  top: 52%;
+  left: 0;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .title {
+    font-size: 1.5rem;
+    letter-spacing: 0.2em;
+  }
+  
+  .logoWrapper {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .progressWrapper {
+    width: 150px;
+  }
+}

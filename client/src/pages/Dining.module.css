@@ -1,0 +1,15 @@
+.dining { padding-bottom: 80px; }
+.hero { text-align: center; padding: 120px 20px 60px; background: linear-gradient(135deg, #1a1a1a, #2d2d2d); }
+.hero h1 { font-size: 3rem; color: white; margin-bottom: 16px; font-weight: 300; }
+.hero p { color: var(--gold-500); }
+.content { max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+.restaurant { display: grid; gap: 40px; margin-bottom: 80px; }
+@media (min-width: 768px) { .restaurant { grid-template-columns: 1fr 1fr; align-items: center; } }
+.image { aspect-ratio: 16/10; }
+.imagePlaceholder { width: 100%; height: 100%; background: linear-gradient(135deg, var(--gold-100), var(--gold-200)); border-radius: 8px; }
+.info { padding: 20px; }
+.cuisine { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold-500); margin-bottom: 8px; }
+.info h2 { font-size: 2rem; margin-bottom: 12px; font-weight: 300; }
+.info p { color: var(--medium-gray); margin-bottom: 8px; }
+.hours { display: flex; align-items: center; gap: 8px; color: var(--charcoal); margin-bottom: 20px; }
+.hours svg { color: var(--gold-500); }

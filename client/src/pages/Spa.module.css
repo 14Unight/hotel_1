@@ -1,0 +1,13 @@
+.spa { padding-bottom: 80px; }
+.hero { text-align: center; padding: 120px 20px 60px; background: linear-gradient(135deg, #1a1a1a, #2d2d2d); }
+.hero h1 { font-size: 3rem; color: white; margin-bottom: 16px; font-weight: 300; }
+.hero p { color: var(--gold-500); }
+.content { max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+.intro { text-align: center; margin-bottom: 60px; }
+.intro h2 { font-size: 2rem; margin-bottom: 8px; font-weight: 300; }
+.intro p { color: var(--medium-gray); }
+.grid { display: grid; gap: 32px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.card { background: white; padding: 32px; border-radius: 8px; box-shadow: var(--shadow-sm); text-align: center; }
+.card h3 { font-size: 1.25rem; margin-bottom: 12px; font-weight: 400; }
+.card p { color: var(--medium-gray); font-size: 0.875rem; margin-bottom: 12px; }
+.details { color: var(--gold-600) !important; font-weight: 500; }

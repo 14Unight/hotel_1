@@ -1,0 +1,21 @@
+/**
+ * Layout Component Styles
+ */
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  /* Add padding-top to account for fixed header */
+  padding-top: 80px;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-top: 100px;
+  }
+}
